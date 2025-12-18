@@ -1,0 +1,112 @@
+/* Main container for cards */
+.card-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #3660b2;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual card styling */
+.card {
+  width: 260px;
+  background: #c51212;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.card h2 {
+  margin-bottom: 20px;
+  font-size: 50px;
+  color: #111827;
+}
+
+/* Paragraph text */
+.card p {
+  color: #e4f1f1;
+  font-size: 15px;
+  line-height: 1.4;
+}
+/* ---------- FIXED HORIZONTAL NAVBAR ---------- */
+.navbar {
+  width: 100%;
+  background: #111827;
+  color: #fff;
+  padding: 15px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  flex-direction: row;   /* ensures horizontal layout */
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;         /* horizontal links */
+  flex-direction: row;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.nav-links li:hover {
+  color: #60a5fa;
+}
+
+/* ---------- HOME SECTION ---------- */
+.home-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffffff;
+}
+
+.home-section h2 {
+  font-size: 28px;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.home-section p {
+  color: #4b5563;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.home-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 400px;
+  text-align: left;
+}
+
+.home-points li {
+  font-size: 16px;
+  padding: 8px 0;
+  color: #374151;
+}
